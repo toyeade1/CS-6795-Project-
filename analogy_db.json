@@ -1,0 +1,581 @@
+[
+  {
+    "name": "sum",
+    "module": "builtins",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "accumulator_operation": "add",
+      "returns_accumulator": true
+    },
+    "example_usage": "total = sum(nums)",
+    "explanation": "Sums an iterable of numbers and returns the total."
+  },
+  {
+    "name": "math.prod",
+    "module": "math",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "accumulator_operation": "mult",
+      "returns_accumulator": true
+    },
+    "example_usage": "from math import prod\nresult = prod(nums)",
+    "explanation": "Multiplies all the numbers in an iterable."
+  },
+  {
+    "name": "statistics.mean",
+    "module": "statistics",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "import statistics as stats\navg = stats.mean(nums)",
+    "explanation": "Computes the arithmetic mean of numerical data."
+  },
+  {
+    "name": "statistics.median",
+    "module": "statistics",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "import statistics\nmedian_val = statistics.median(nums)",
+    "explanation": "Computes the median (middle value) of numerical data."
+  },
+  {
+    "name": "statistics.mode",
+    "module": "statistics",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "import statistics\nmost_common = statistics.mode(nums)",
+    "explanation": "Returns the most common value in the data."
+  },
+  {
+    "name": "statistics.stdev",
+    "module": "statistics",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "import statistics\nstd_dev = statistics.stdev(nums)",
+    "explanation": "Calculates the standard deviation of numerical data."
+  },
+  {
+    "name": "statistics.variance",
+    "module": "statistics",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "import statistics\nvar = statistics.variance(nums)",
+    "explanation": "Calculates the variance of numerical data."
+  },
+  {
+    "name": "numpy.mean",
+    "module": "numpy",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "import numpy as np\navg = np.mean(arr)",
+    "explanation": "Computes the mean value of elements in a NumPy array."
+  },
+  {
+    "name": "numpy.sum",
+    "module": "numpy",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "accumulator_operation": "add",
+      "returns_accumulator": true
+    },
+    "example_usage": "import numpy as np\ntotal = np.sum(arr)",
+    "explanation": "Sums array elements along specified axis."
+  },
+  {
+    "name": "numpy.prod",
+    "module": "numpy",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "accumulator_operation": "mult",
+      "returns_accumulator": true
+    },
+    "example_usage": "import numpy as np\nproduct = np.prod(arr)",
+    "explanation": "Computes the product of array elements."
+  },
+  {
+    "name": "numpy.std",
+    "module": "numpy",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "import numpy as np\nstd = np.std(arr)",
+    "explanation": "Computes the standard deviation along specified axis."
+  },
+  {
+    "name": "len",
+    "module": "builtins",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "accumulator_operation": "add",
+      "returns_accumulator": true
+    },
+    "example_usage": "count = len(items)",
+    "explanation": "Returns the number of items in a container."
+  },
+  {
+    "name": "max",
+    "module": "builtins",
+    "pattern": "search",
+    "features": {
+      "uses_comparison": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "largest = max(nums)",
+    "explanation": "Finds the maximum element in an iterable."
+  },
+  {
+    "name": "min",
+    "module": "builtins",
+    "pattern": "search",
+    "features": {
+      "uses_comparison": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "smallest = min(nums)",
+    "explanation": "Finds the minimum element in an iterable."
+  },
+  {
+    "name": "any",
+    "module": "builtins",
+    "pattern": "search",
+    "features": {
+      "uses_comparison": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "has_positive = any(x > 0 for x in nums)",
+    "explanation": "Returns True if any element of the iterable is truthy."
+  },
+  {
+    "name": "all",
+    "module": "builtins",
+    "pattern": "search",
+    "features": {
+      "uses_comparison": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "all_positive = all(x > 0 for x in nums)",
+    "explanation": "Returns True if all elements of the iterable are truthy."
+  },
+  {
+    "name": "next",
+    "module": "builtins",
+    "pattern": "search",
+    "features": {
+      "uses_comparison": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "first_match = next((x for x in nums if x > 0), None)",
+    "explanation": "Retrieves the next item from an iterator."
+  },
+  {
+    "name": "index",
+    "module": "list-method",
+    "pattern": "search",
+    "features": {
+      "uses_comparison": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "position = items.index('target')",
+    "explanation": "Returns the index of the first occurrence of a value."
+  },
+  {
+    "name": "numpy.argmax",
+    "module": "numpy",
+    "pattern": "search",
+    "features": {
+      "uses_comparison": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "import numpy as np\nmax_idx = np.argmax(arr)",
+    "explanation": "Returns the index of the maximum value."
+  },
+  {
+    "name": "numpy.argmin",
+    "module": "numpy",
+    "pattern": "search",
+    "features": {
+      "uses_comparison": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "import numpy as np\nmin_idx = np.argmin(arr)",
+    "explanation": "Returns the index of the minimum value."
+  },
+  {
+    "name": "filter",
+    "module": "builtins",
+    "pattern": "filter",
+    "features": {
+      "appends_to_list": true,
+      "conditional_inside_loop": true
+    },
+    "example_usage": "positives = list(filter(lambda x: x > 0, nums))",
+    "explanation": "Filters elements of an iterable based on a predicate."
+  },
+  {
+    "name": "list-comprehension-filter",
+    "module": "syntax",
+    "pattern": "filter",
+    "features": {
+      "appends_to_list": true,
+      "conditional_inside_loop": true
+    },
+    "example_usage": "positives = [x for x in nums if x > 0]",
+    "explanation": "List comprehension for filtering elements."
+  },
+  {
+    "name": "itertools.filterfalse",
+    "module": "itertools",
+    "pattern": "filter",
+    "features": {
+      "appends_to_list": true,
+      "conditional_inside_loop": true
+    },
+    "example_usage": "from itertools import filterfalse\nnegatives = list(filterfalse(lambda x: x > 0, nums))",
+    "explanation": "Filters elements where the predicate is False."
+  },
+  {
+    "name": "numpy.where",
+    "module": "numpy",
+    "pattern": "filter",
+    "features": {
+      "appends_to_list": true,
+      "conditional_inside_loop": true,
+      "uses_comparison": true
+    },
+    "example_usage": "import numpy as np\nindices = np.where(arr > 0)",
+    "explanation": "Returns indices where condition is True."
+  },
+  {
+    "name": "map",
+    "module": "builtins",
+    "pattern": "map",
+    "features": {
+      "appends_to_list": true
+    },
+    "example_usage": "squares = list(map(lambda x: x * x, nums))",
+    "explanation": "Applies a function to each item of an iterable."
+  },
+  {
+    "name": "list-comprehension-map",
+    "module": "syntax",
+    "pattern": "map",
+    "features": {
+      "appends_to_list": true
+    },
+    "example_usage": "squares = [x * x for x in nums]",
+    "explanation": "List comprehension for mapping elements."
+  },
+  {
+    "name": "itertools.starmap",
+    "module": "itertools",
+    "pattern": "map",
+    "features": {
+      "appends_to_list": true
+    },
+    "example_usage": "from itertools import starmap\nresults = list(starmap(pow, [(2,3), (3,2)]))",
+    "explanation": "Maps function using arguments from tuples."
+  },
+  {
+    "name": "numpy.vectorize",
+    "module": "numpy",
+    "pattern": "map",
+    "features": {
+      "appends_to_list": true
+    },
+    "example_usage": "import numpy as np\nvfunc = np.vectorize(lambda x: x**2)\nresult = vfunc(arr)",
+    "explanation": "Vectorizes a function to operate on arrays."
+  },
+  {
+    "name": "sorted",
+    "module": "builtins",
+    "pattern": "sorting",
+    "features": {
+      "has_swap_pattern": true,
+      "uses_comparison": true
+    },
+    "example_usage": "sorted_nums = sorted(nums)",
+    "explanation": "Returns a new sorted list from the items in an iterable."
+  },
+  {
+    "name": "list.sort",
+    "module": "list-method",
+    "pattern": "sorting",
+    "features": {
+      "has_swap_pattern": true,
+      "uses_comparison": true
+    },
+    "example_usage": "nums.sort()",
+    "explanation": "Sorts the list in place."
+  },
+  {
+    "name": "sorted-reverse",
+    "module": "builtins",
+    "pattern": "sorting",
+    "features": {
+      "has_swap_pattern": true,
+      "uses_comparison": true
+    },
+    "example_usage": "sorted_desc = sorted(nums, reverse=True)",
+    "explanation": "Returns a sorted list in descending order."
+  },
+  {
+    "name": "sorted-key",
+    "module": "builtins",
+    "pattern": "sorting",
+    "features": {
+      "has_swap_pattern": true,
+      "uses_comparison": true
+    },
+    "example_usage": "sorted_by_len = sorted(words, key=len)",
+    "explanation": "Sorts using a custom key function."
+  },
+  {
+    "name": "numpy.sort",
+    "module": "numpy",
+    "pattern": "sorting",
+    "features": {
+      "has_swap_pattern": true,
+      "uses_comparison": true
+    },
+    "example_usage": "import numpy as np\nsorted_arr = np.sort(arr)",
+    "explanation": "Returns a sorted copy of an array."
+  },
+  {
+    "name": "numpy.argsort",
+    "module": "numpy",
+    "pattern": "sorting",
+    "features": {
+      "has_swap_pattern": true,
+      "uses_comparison": true
+    },
+    "example_usage": "import numpy as np\nindices = np.argsort(arr)",
+    "explanation": "Returns indices that would sort the array."
+  },
+  {
+    "name": "heapq.nsmallest",
+    "module": "heapq",
+    "pattern": "sorting",
+    "features": {
+      "has_swap_pattern": true,
+      "uses_comparison": true
+    },
+    "example_usage": "import heapq\nsmallest_3 = heapq.nsmallest(3, nums)",
+    "explanation": "Returns the n smallest elements."
+  },
+  {
+    "name": "heapq.nlargest",
+    "module": "heapq",
+    "pattern": "sorting",
+    "features": {
+      "has_swap_pattern": true,
+      "uses_comparison": true
+    },
+    "example_usage": "import heapq\nlargest_3 = heapq.nlargest(3, nums)",
+    "explanation": "Returns the n largest elements."
+  },
+  {
+    "name": "reversed",
+    "module": "builtins",
+    "pattern": "sorting",
+    "features": {
+      "is_reverse_loop": true
+    },
+    "example_usage": "reversed_list = list(reversed(nums))",
+    "explanation": "Returns a reverse iterator over the sequence."
+  },
+  {
+    "name": "enumerate",
+    "module": "builtins",
+    "pattern": "map",
+    "features": {
+      "has_loop": true,
+      "appends_to_list": true
+    },
+    "example_usage": "for i, val in enumerate(items):\n    print(i, val)",
+    "explanation": "Adds counter to an iterable and returns enumerate object."
+  },
+  {
+    "name": "zip",
+    "module": "builtins",
+    "pattern": "map",
+    "features": {
+      "has_loop": true,
+      "appends_to_list": true
+    },
+    "example_usage": "for a, b in zip(list1, list2):\n    print(a, b)",
+    "explanation": "Aggregates elements from multiple iterables."
+  },
+  {
+    "name": "itertools.chain",
+    "module": "itertools",
+    "pattern": "iteration",
+    "features": {
+      "has_loop": true
+    },
+    "example_usage": "from itertools import chain\nfor item in chain(list1, list2):\n    process(item)",
+    "explanation": "Chains multiple iterables together."
+  },
+  {
+    "name": "itertools.cycle",
+    "module": "itertools",
+    "pattern": "iteration",
+    "features": {
+      "has_loop": true
+    },
+    "example_usage": "from itertools import cycle\nfor item in cycle(items):\n    process(item)",
+    "explanation": "Cycles through an iterable indefinitely."
+  },
+  {
+    "name": "itertools.repeat",
+    "module": "itertools",
+    "pattern": "iteration",
+    "features": {
+      "has_loop": true
+    },
+    "example_usage": "from itertools import repeat\nfor item in repeat(value, 5):\n    process(item)",
+    "explanation": "Repeats an object a specified number of times."
+  },
+  {
+    "name": "itertools.islice",
+    "module": "itertools",
+    "pattern": "iteration",
+    "features": {
+      "has_loop": true
+    },
+    "example_usage": "from itertools import islice\nfor item in islice(items, 5, 10):\n    process(item)",
+    "explanation": "Slices an iterator like list slicing."
+  },
+  {
+    "name": "itertools.groupby",
+    "module": "itertools",
+    "pattern": "iteration",
+    "features": {
+      "has_loop": true
+    },
+    "example_usage": "from itertools import groupby\nfor key, group in groupby(items, key=func):\n    process(key, list(group))",
+    "explanation": "Groups consecutive elements by a key function."
+  },
+  {
+    "name": "itertools.accumulate",
+    "module": "itertools",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "accumulator_operation": "add",
+      "returns_accumulator": true
+    },
+    "example_usage": "from itertools import accumulate\nrunning_sum = list(accumulate(nums))",
+    "explanation": "Returns running totals of an iterable."
+  },
+  {
+    "name": "functools.reduce",
+    "module": "functools",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "from functools import reduce\ntotal = reduce(lambda x, y: x + y, nums)",
+    "explanation": "Applies a function cumulatively to reduce iterable to single value."
+  },
+  {
+    "name": "collections.Counter",
+    "module": "collections",
+    "pattern": "aggregation",
+    "features": {
+      "modifies_dict": true,
+      "uses_accumulator": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "from collections import Counter\nfreq = Counter(items)",
+    "explanation": "Counts occurrences of elements in an iterable."
+  },
+  {
+    "name": "str.join",
+    "module": "str-method",
+    "pattern": "aggregation",
+    "features": {
+      "uses_accumulator": true,
+      "accumulator_operation": "add",
+      "returns_accumulator": true
+    },
+    "example_usage": "result = ','.join(strings)",
+    "explanation": "Concatenates strings with a separator."
+  },
+  {
+    "name": "list.extend",
+    "module": "list-method",
+    "pattern": "aggregation",
+    "features": {
+      "appends_to_list": true
+    },
+    "example_usage": "result.extend(items)",
+    "explanation": "Extends list by appending elements from an iterable."
+  },
+  {
+    "name": "set",
+    "module": "builtins",
+    "pattern": "filter",
+    "features": {
+      "appends_to_list": true,
+      "conditional_inside_loop": true
+    },
+    "example_usage": "unique = set(items)",
+    "explanation": "Creates a set of unique elements from an iterable."
+  },
+  {
+    "name": "dict.fromkeys",
+    "module": "dict-method",
+    "pattern": "filter",
+    "features": {
+      "appends_to_list": true
+    },
+    "example_usage": "unique = list(dict.fromkeys(items))",
+    "explanation": "Removes duplicates while preserving order."
+  },
+  {
+    "name": "in-operator",
+    "module": "syntax",
+    "pattern": "search",
+    "features": {
+      "uses_comparison": true,
+      "returns_accumulator": true
+    },
+    "example_usage": "found = target in items",
+    "explanation": "Checks if an element exists in a collection."
+  },
+  {
+    "name": "generic-for-loop",
+    "module": "syntax",
+    "pattern": "iteration",
+    "features": {
+      "has_loop": true
+    },
+    "example_usage": "for x in items:\n    ...",
+    "explanation": "Basic iteration pattern; consider if a library function abstracts it."
+  }
+]

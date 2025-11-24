@@ -1,0 +1,90 @@
+[
+  {
+    "filename": "snippet1_sum.py",
+    "expected_analogies": ["sum"]
+  },
+  {
+    "filename": "snippet2_mean.py",
+    "expected_analogies": ["statistics.mean", "numpy.mean", "sum"]
+  },
+  {
+    "filename": "snippet3_filter.py",
+    "expected_analogies": ["filter", "list-comprehension-filter"]
+  },
+  {
+    "filename": "snippet4_map.py",
+    "expected_analogies": ["map", "list-comprehension-map"]
+  },
+  {
+    "filename": "snippet5_max.py",
+    "expected_analogies": ["max"]
+  },
+  {
+    "filename": "snippet6_any.py",
+    "expected_analogies": ["any"]
+  },
+  {
+    "filename": "snippet7_sort.py",
+    "expected_analogies": ["sorted", "list.sort"]
+  },
+  {
+    "filename": "snippet8_filter_negatives.py",
+    "expected_analogies": ["filter", "list-comprehension-filter"]
+  },
+  {
+    "filename": "snippet9_map_square.py",
+    "expected_analogies": ["map", "list-comprehension-map"]
+  },
+  {
+    "filename": "snippet10_custom_max.py",
+    "expected_analogies": ["max"]
+  },
+  {
+    "filename": "snippet11_product.py",
+    "expected_analogies": ["math.prod", "numpy.prod", "functools.reduce"]
+  },
+  {
+    "filename": "snippet12_count.py",
+    "expected_analogies": ["len"]
+  },
+  {
+    "filename": "snippet13_enumerate_pattern.py",
+    "expected_analogies": ["enumerate"]
+  },
+  {
+    "filename": "snippet14_zip_pattern.py",
+    "expected_analogies": ["zip"]
+  },
+  {
+    "filename": "snippet15_counter.py",
+    "expected_analogies": ["collections.Counter"]
+  },
+  {
+    "filename": "snippet16_reduce_sum.py",
+    "expected_analogies": ["functools.reduce", "sum", "itertools.accumulate"]
+  },
+  {
+    "filename": "snippet17_unique.py",
+    "expected_analogies": ["set", "dict.fromkeys"]
+  },
+  {
+    "filename": "snippet18_reverse.py",
+    "expected_analogies": ["reversed"]
+  },
+  {
+    "filename": "snippet19_find_first.py",
+    "expected_analogies": ["next"]
+  },
+  {
+    "filename": "snippet20_join_strings.py",
+    "expected_analogies": ["str.join"]
+  },
+  {
+    "filename": "snippet21_all.py",
+    "expected_analogies": ["all"]
+  },
+  {
+    "filename": "snippet22_min.py",
+    "expected_analogies": ["min"]
+  }
+]
