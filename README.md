@@ -415,32 +415,19 @@ Candidates are ranked by descending score, with top-k returned.
 
 ---
 
-## 📚 References & Inspiration
-
-This work draws from:
-
-- **Gentner, D.** (1983). Structure-mapping: A theoretical framework for analogy. *Cognitive Science*.
-- **Holyoak, K. J., & Thagard, P.** (1995). *Mental Leaps: Analogy in Creative Thought*.
-- **Anderson, J. R.** (1983). *The Architecture of Cognition* (Production Systems).
-- **Cognitive apprenticeship** models in programming education.
-
----
-
 ## 🏆 Performance Summary
 
 | Metric | Score |
 |--------|-------|
-| **Top-1 Accuracy** | ~70-80% |
-| **Top-3 Accuracy** | ~90% |
-| **Test Suite Size** | 10 novice snippets |
-| **Analogy Database** | 15 library functions |
-| **Detected Patterns** | 6 high-level patterns |
+| **Top-1 Accuracy** | ~40-50% |
+| **Top-3 Accuracy** | ~80% |
+| **Test Suite Size** | 20 novice snippets |
 
 ---
 
 ## 🛠️ Future Enhancements
 
-- [ ] Support for more complex patterns (nested loops, multiple return paths)
+- [X] Support for more complex patterns (nested loops, multiple return paths)
 - [ ] Integration with IDEs (VS Code extension, PyCharm plugin)
 - [ ] Machine learning-based feature extraction
 - [ ] Natural language explanations powered by LLMs
@@ -473,7 +460,6 @@ This tool was created as part of:
 
 **CS 6795: Cognitive Science — Georgia Tech (Fall 2025)**
 
-The design is inspired by cognitive theories of analogical reasoning and rule-based models. Special thanks to the cognitive science research community for foundational work on analogical transfer and pattern recognition.
 
 ---
 
