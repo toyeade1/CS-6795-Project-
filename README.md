@@ -81,7 +81,7 @@ analogical_code_tool/
 **Zero external dependencies required!** Just Python 3.9+:
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/toyeade1/CS-6795-Project-.git>
 cd analogical_code_tool
 ```
 
